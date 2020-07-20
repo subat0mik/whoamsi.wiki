@@ -21,7 +21,7 @@ The purpose of this wiki is to be a repository of endpoint protection (AV, EDR, 
 | Panda | | | |
 | SentinelOne | | | |
 | Sophos    |   N  | 02/20/19    | https://community.sophos.com/products/endpoint-security-control/f/sophos-endpoint-software/88584/windows-10-support-for-amsi
-| Symantec | Y | 06/24/2020 | AMSI support as of v14.3  https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/symantec-security-software/endpoint-security-and-management/endpoint-protection/all/release-notes/What's-new-for-Symantec-Endpoint-Protection-14_3-.html|
+| Symantec | Y | 07/15/2020 | https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/symantec-security-software/endpoint-security-and-management/endpoint-protection/all/release-notes/Whats-new-for-Symantec-Endpoint-Protection-14_3-.html Thanks, [Jeff McJunkin](https://github.com/jeffmcjunkin)!|
 | ThreatTrack Vipre | | | |
 | Trend Micro | | | |
 | Windows Defender | Y | 06/09/2015 | https://www.microsoft.com/security/blog/2015/06/09/windows-10-to-offer-application-developers-new-malware-defenses/
